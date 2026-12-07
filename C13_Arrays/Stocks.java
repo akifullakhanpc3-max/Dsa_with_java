@@ -20,8 +20,9 @@ public class Stocks {
             }
         }
 
-        System.out.println(buying_price);
-        System.out.println(max_profit);
+        System.out.println("buying stock"+buying_price);
+        System.out.println("Profit "+max_profit);
+        System.out.println("selling at "+(buying_price+max_profit ));
     }
     public static void main(String[] args) {
         int prices[] =  {7,1,5,4,6,4};
