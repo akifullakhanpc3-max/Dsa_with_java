@@ -20,9 +20,28 @@ class Solution {
         return false;
     }
 }
+
+class sample{
+    int x;
+
+    @Override
+    public int hashCode() {
+        return 123456;
+    }
+
+   
+    
+}
 public class easy {
     public static void main(String[] args) {
         System.out.println(Solution.isPalindrome(121));
+
+
+
+        sample s1=  new sample();
+        sample s2 = new sample();
+
+        System.out.println(s1+"\n"+s2);
     }
     
 }
