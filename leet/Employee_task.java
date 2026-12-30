@@ -19,6 +19,8 @@ class Employee {
 
         if (name.length() > 2) {
             this.id = name.substring(0, 3) + id;
+
+            
         } else {
             this.id = name + id;
         }

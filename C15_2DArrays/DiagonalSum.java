@@ -28,9 +28,7 @@ public class DiagonalSum {
             sum += arr[i][i];
             if (i != arr[0].length - i - 1)
                 sum += arr[i][arr[0].length - 1 - i];
-
         }
-
         // sum= primary_diagonal+secondary_diagonal;
         System.out.println(sum);
     }
